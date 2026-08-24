@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Agent Compliance Monitoring System",
+  "description": "Production-grade multi-agent AI compliance surveillance platform with 4 specialized autonomous agents, inter-agent protocols, conflict resolution, HITL escalation, and 20 real-world SEC/FCA/FINRA/OFAC scenarios across Parts A-F.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
